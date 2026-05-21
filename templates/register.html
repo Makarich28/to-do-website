@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Регистрация</title>
+</head>
+
+<body>
+
+<h1>Регистрация</h1>
+
+{% if message %}
+<p style="color:red">{{ message }}</p>
+{% endif %}
+
+<form method="POST">
+    {{ form.hidden_tag() }}
+
+    <p>
+        {{ form.name.label }}<br>
+        {{ form.name() }}
+    </p>
+
+    <p>
+        {{ form.password.label }}<br>
+        {{ form.password() }}
+    </p>
+
+    <p>
+        {{ form.password_again.label }}<br>
+        {{ form.password_again() }}
+    </p>
+
+    <button type="submit">Зарегистрироваться</button>
+</form>
+
+<a href="/login">Уже есть аккаунт</a>
+
+</body>
+</html>

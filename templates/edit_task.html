@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block title %}Редактирование задачи{% endblock %}
+
+{% block content %}
+
+<h1>Редактирование задачи</h1>
+
+<div class="form-container">
+
+    <!-- ФОРМА РЕДАКТИРОВАНИЯ ЗАДАЧИ -->
+    <form method="POST" class="task-form">
+
+        {{ form.hidden_tag() }}
+
+        <div class="form-group">
+            {{ form.title.label }}
+            {{ form.title(class="input") }}
+        </div>
+
+        <div class="form-group">
+            {{ form.category.label }}
+            {{ form.category(class="input") }}
+        </div>
+
+        <div class="form-group">
+            {{ form.importance.label }}
+            {{ form.importance(class="input") }}
+        </div>
+
+        <div class="checkbox-group">
+            {{ form.completed() }}
+            {{ form.completed.label }}
+        </div>
+
+        <div class="form-group">
+            {{ form.submit(class="btn-primary") }}
+        </div>
+
+    </form>
+
+    <hr>
+
+    <!-- ФОРМА СОЗДАНИЯ КАТЕГОРИИ -->
+    <h3>Добавить категорию</h3>
+
+    <form method="POST" class="category-form">
+
+        {{ category_form.hidden_tag() }}
+
+        <div class="form-group">
+            {{ category_form.new_category.label }}
+            {{ category_form.new_category(class="input") }}
+        </div>
+
+        <div class="form-group">
+            {{ category_form.submit_new_category(class="btn-secondary") }}
+        </div>
+
+    </form>
+
+</div>
+
+{% endblock %}

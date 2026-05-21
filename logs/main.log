@@ -1,0 +1,227 @@
+2026-05-21 22:25:10,495 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-21 22:25:10,495 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:25:10,511 | INFO |  * Restarting with stat
+2026-05-21 22:25:10,971 | WARNING |  * Debugger is active!
+2026-05-21 22:25:10,986 | INFO |  * Debugger PIN: 560-940-666
+2026-05-21 22:28:08,720 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-21 22:28:08,720 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:28:08,722 | INFO |  * Restarting with stat
+2026-05-21 22:28:09,206 | WARNING |  * Debugger is active!
+2026-05-21 22:28:09,208 | INFO |  * Debugger PIN: 560-940-666
+2026-05-21 22:31:26,751 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-21 22:31:26,751 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:31:26,751 | INFO |  * Restarting with stat
+2026-05-21 22:31:27,400 | WARNING |  * Debugger is active!
+2026-05-21 22:31:27,400 | INFO |  * Debugger PIN: 560-940-666
+2026-05-21 22:32:15,662 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-21 22:32:15,662 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:32:15,678 | INFO |  * Restarting with stat
+2026-05-21 22:32:16,105 | WARNING |  * Debugger is active!
+2026-05-21 22:32:16,122 | INFO |  * Debugger PIN: 560-940-666
+2026-05-21 22:32:36,933 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-21 22:32:36,933 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:32:36,933 | INFO |  * Restarting with stat
+2026-05-21 22:32:37,599 | WARNING |  * Debugger is active!
+2026-05-21 22:32:37,599 | INFO |  * Debugger PIN: 560-940-666
+2026-05-21 22:33:05,021 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-21 22:33:05,021 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:33:05,021 | INFO |  * Restarting with stat
+2026-05-21 22:33:05,637 | WARNING |  * Debugger is active!
+2026-05-21 22:33:05,637 | INFO |  * Debugger PIN: 560-940-666
+2026-05-21 22:33:13,525 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-21 22:33:13,525 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:33:13,525 | INFO |  * Restarting with stat
+2026-05-21 22:33:14,111 | WARNING |  * Debugger is active!
+2026-05-21 22:33:14,111 | INFO |  * Debugger PIN: 560-940-666
+2026-05-21 22:33:48,905 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-21 22:33:48,905 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:33:48,905 | INFO |  * Restarting with stat
+2026-05-21 22:33:49,565 | WARNING |  * Debugger is active!
+2026-05-21 22:33:49,570 | INFO |  * Debugger PIN: 560-940-666
+2026-05-21 22:35:32,073 | INFO |  * Detected change in 'C:\\Users\\abram\\PycharmProjects\\todo-website\\extensions.py', reloading
+2026-05-21 22:35:32,208 | INFO |  * Restarting with stat
+2026-05-21 22:35:32,911 | WARNING |  * Debugger is active!
+2026-05-21 22:35:32,913 | INFO |  * Debugger PIN: 560-940-666
+2026-05-21 22:35:55,042 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-21 22:35:55,042 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:36:34,172 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-21 22:36:34,172 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:36:44,846 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-21 22:36:44,846 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:38:22,504 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-21 22:38:22,504 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:38:22,504 | INFO |  * Restarting with stat
+2026-05-21 22:38:23,094 | WARNING |  * Debugger is active!
+2026-05-21 22:38:23,100 | INFO |  * Debugger PIN: 560-940-666
+2026-05-21 22:38:54,586 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-05-21 22:38:54,586 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:38:54,586 | INFO |  * Restarting with stat
+2026-05-21 22:38:55,047 | WARNING |  * Debugger is active!
+2026-05-21 22:38:55,053 | INFO |  * Debugger PIN: 560-940-666
+2026-05-21 22:39:08,796 | INFO | 127.0.0.1 - - [21/May/2026 22:39:08] "[33mGET /sample_page HTTP/1.1[0m" 404 -
+2026-05-21 22:39:08,991 | INFO | 127.0.0.1 - - [21/May/2026 22:39:08] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-21 22:39:12,019 | INFO | 127.0.0.1 - - [21/May/2026 22:39:12] "[31m[1mGET / HTTP/1.1[0m" 401 -
+2026-05-21 22:39:18,648 | INFO | 127.0.0.1 - - [21/May/2026 22:39:18] "[33mGET /sample_page HTTP/1.1[0m" 404 -
+2026-05-21 22:39:22,869 | INFO | 127.0.0.1 - - [21/May/2026 22:39:22] "[31m[1mGET / HTTP/1.1[0m" 401 -
+2026-05-21 22:39:58,847 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-21 22:39:58,847 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:39:58,847 | INFO |  * Restarting with stat
+2026-05-21 22:39:59,403 | WARNING |  * Debugger is active!
+2026-05-21 22:39:59,403 | INFO |  * Debugger PIN: 560-940-666
+2026-05-21 22:40:02,827 | INFO | 127.0.0.1 - - [21/May/2026 22:40:02] "[31m[1mGET / HTTP/1.1[0m" 401 -
+2026-05-21 22:40:42,687 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-21 22:40:42,687 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:40:42,687 | INFO |  * Restarting with stat
+2026-05-21 22:40:43,180 | WARNING |  * Debugger is active!
+2026-05-21 22:40:43,195 | INFO |  * Debugger PIN: 560-940-666
+2026-05-21 22:42:31,131 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-21 22:42:31,131 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:42:31,131 | INFO |  * Restarting with stat
+2026-05-21 22:42:31,560 | WARNING |  * Debugger is active!
+2026-05-21 22:42:31,560 | INFO |  * Debugger PIN: 560-940-666
+2026-05-21 22:44:42,854 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-21 22:44:42,854 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:44:42,854 | INFO |  * Restarting with stat
+2026-05-21 22:44:43,359 | WARNING |  * Debugger is active!
+2026-05-21 22:44:43,359 | INFO |  * Debugger PIN: 560-940-666
+2026-05-21 22:46:59,736 | INFO |  * Detected change in 'C:\\Users\\abram\\PycharmProjects\\todo-website\\main.py', reloading
+2026-05-21 22:47:00,322 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.16.0.1:8080
+2026-05-21 22:47:00,322 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:47:07,690 | INFO | 127.0.0.1 - - [21/May/2026 22:47:07] "[31m[1mGET / HTTP/1.1[0m" 401 -
+2026-05-21 22:47:07,919 | INFO | 127.0.0.1 - - [21/May/2026 22:47:07] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-21 22:49:46,064 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.16.0.1:8080
+2026-05-21 22:49:46,064 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:49:49,548 | INFO | 127.0.0.1 - - [21/May/2026 22:49:49] "[32mGET / HTTP/1.1[0m" 302 -
+2026-05-21 22:49:49,554 | INFO | Login page opened
+2026-05-21 22:49:49,554 | ERROR | Exception on /login [GET]
+Traceback (most recent call last):
+  File "C:\Users\abram\PycharmProjects\todo-website\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abram\PycharmProjects\todo-website\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abram\PycharmProjects\todo-website\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abram\PycharmProjects\todo-website\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abram\PycharmProjects\todo-website\routes\auth_routes.py", line 64, in login
+    form = LoginForm()
+           ^^^^^^^^^^^
+  File "C:\Users\abram\PycharmProjects\todo-website\venv\Lib\site-packages\wtforms\form.py", line 209, in __call__
+    return type.__call__(cls, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abram\PycharmProjects\todo-website\venv\Lib\site-packages\flask_wtf\form.py", line 73, in __init__
+    super().__init__(formdata=formdata, **kwargs)
+  File "C:\Users\abram\PycharmProjects\todo-website\venv\Lib\site-packages\wtforms\form.py", line 287, in __init__
+    self.process(formdata, obj, data=data, **kwargs)
+  File "C:\Users\abram\PycharmProjects\todo-website\venv\Lib\site-packages\wtforms\form.py", line 128, in process
+    field.process(formdata, data, extra_filters=field_extra_filters)
+  File "C:\Users\abram\PycharmProjects\todo-website\venv\Lib\site-packages\wtforms\csrf\core.py", line 44, in process
+    self.current_token = self.csrf_impl.generate_csrf_token(self)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abram\PycharmProjects\todo-website\venv\Lib\site-packages\flask_wtf\csrf.py", line 168, in generate_csrf_token
+    return generate_csrf(
+           ^^^^^^^^^^^^^^
+  File "C:\Users\abram\PycharmProjects\todo-website\venv\Lib\site-packages\flask_wtf\csrf.py", line 38, in generate_csrf
+    secret_key = _get_config(
+                 ^^^^^^^^^^^^
+  File "C:\Users\abram\PycharmProjects\todo-website\venv\Lib\site-packages\flask_wtf\csrf.py", line 157, in _get_config
+    raise RuntimeError(message)
+RuntimeError: A secret key is required to use CSRF.
+2026-05-21 22:49:49,554 | INFO | 127.0.0.1 - - [21/May/2026 22:49:49] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-05-21 22:51:08,548 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.16.0.1:8080
+2026-05-21 22:51:08,550 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:51:08,550 | INFO |  * Restarting with stat
+2026-05-21 22:51:09,037 | WARNING |  * Debugger is active!
+2026-05-21 22:51:09,053 | INFO |  * Debugger PIN: 560-940-666
+2026-05-21 22:51:14,898 | INFO | Login page opened
+2026-05-21 22:51:14,911 | INFO | 127.0.0.1 - - [21/May/2026 22:51:14] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2026-05-21 22:51:15,057 | INFO | 127.0.0.1 - - [21/May/2026 22:51:15] "GET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-05-21 22:51:15,063 | INFO | 127.0.0.1 - - [21/May/2026 22:51:15] "GET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-05-21 22:51:15,121 | INFO | 127.0.0.1 - - [21/May/2026 22:51:15] "GET /login?__debugger__=yes&cmd=resource&f=console.png&s=4ZvyaaDUD92boxcF4i3h HTTP/1.1" 200 -
+2026-05-21 22:51:15,177 | INFO | 127.0.0.1 - - [21/May/2026 22:51:15] "GET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-05-21 22:51:40,820 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.16.0.1:8080
+2026-05-21 22:51:40,820 | INFO | [33mPress CTRL+C to quit[0m
+2026-05-21 22:51:40,822 | INFO |  * Restarting with stat
+2026-05-21 22:51:41,515 | WARNING |  * Debugger is active!
+2026-05-21 22:51:41,515 | INFO |  * Debugger PIN: 560-940-666
+2026-05-21 22:51:43,711 | INFO | Login page opened
+2026-05-21 22:51:43,738 | INFO | 127.0.0.1 - - [21/May/2026 22:51:43] "GET /login HTTP/1.1" 200 -
+2026-05-21 22:51:49,045 | INFO | Login page opened
+2026-05-21 22:51:49,049 | INFO | Login attempt: makr
+2026-05-21 22:51:49,057 | WARNING | Failed login attempt: makr
+2026-05-21 22:51:49,057 | INFO | 127.0.0.1 - - [21/May/2026 22:51:49] "POST /login HTTP/1.1" 200 -
+2026-05-21 22:51:49,962 | INFO | Register page opened
+2026-05-21 22:51:49,968 | INFO | 127.0.0.1 - - [21/May/2026 22:51:49] "GET /register HTTP/1.1" 200 -
+2026-05-21 22:51:54,091 | INFO | Register page opened
+2026-05-21 22:51:54,093 | INFO | Registration attempt: Макар
+2026-05-21 22:51:54,218 | INFO | User registered successfully: Макар
+2026-05-21 22:51:54,218 | INFO | 127.0.0.1 - - [21/May/2026 22:51:54] "[32mPOST /register HTTP/1.1[0m" 302 -
+2026-05-21 22:51:54,218 | INFO | Login page opened
+2026-05-21 22:51:54,229 | INFO | 127.0.0.1 - - [21/May/2026 22:51:54] "GET /login HTTP/1.1" 200 -
+2026-05-21 22:51:57,025 | INFO | Login page opened
+2026-05-21 22:51:57,027 | INFO | Login attempt: Макар
+2026-05-21 22:51:57,147 | INFO | Successful login: Макар
+2026-05-21 22:51:57,148 | INFO | 127.0.0.1 - - [21/May/2026 22:51:57] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-05-21 22:51:57,159 | INFO | Index page opened by user: Макар
+2026-05-21 22:51:57,160 | INFO | Filters applied | user=Макар | sort=importance_desc | status=all | category=all
+2026-05-21 22:51:57,167 | INFO | Tasks loaded successfully | user=Макар | count=0
+2026-05-21 22:51:57,199 | INFO | 127.0.0.1 - - [21/May/2026 22:51:57] "GET / HTTP/1.1" 200 -
+2026-05-21 22:51:57,349 | INFO | 127.0.0.1 - - [21/May/2026 22:51:57] "GET /static/js/main.js HTTP/1.1" 200 -
+2026-05-21 22:51:57,349 | INFO | 127.0.0.1 - - [21/May/2026 22:51:57] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-05-21 22:53:35,639 | INFO | Index page opened by user: Макар
+2026-05-21 22:53:35,639 | INFO | Filters applied | user=Макар | sort=importance_desc | status=all | category=all
+2026-05-21 22:53:35,641 | INFO | Tasks loaded successfully | user=Макар | count=0
+2026-05-21 22:53:35,653 | INFO | 127.0.0.1 - - [21/May/2026 22:53:35] "GET / HTTP/1.1" 200 -
+2026-05-21 22:53:35,697 | INFO | 127.0.0.1 - - [21/May/2026 22:53:35] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-05-21 22:53:35,710 | INFO | 127.0.0.1 - - [21/May/2026 22:53:35] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-05-21 22:54:23,925 | INFO | Index page opened by user: Макар
+2026-05-21 22:54:23,925 | INFO | Filters applied | user=Макар | sort=importance_desc | status=all | category=all
+2026-05-21 22:54:23,928 | INFO | Tasks loaded successfully | user=Макар | count=0
+2026-05-21 22:54:23,934 | INFO | 127.0.0.1 - - [21/May/2026 22:54:23] "GET / HTTP/1.1" 200 -
+2026-05-21 22:54:23,990 | INFO | 127.0.0.1 - - [21/May/2026 22:54:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-05-21 22:54:23,994 | INFO | 127.0.0.1 - - [21/May/2026 22:54:23] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-05-21 22:54:59,152 | INFO | Index page opened by user: Макар
+2026-05-21 22:54:59,152 | INFO | Filters applied | user=Макар | sort=importance_desc | status=all | category=all
+2026-05-21 22:54:59,153 | INFO | Tasks loaded successfully | user=Макар | count=0
+2026-05-21 22:54:59,170 | INFO | 127.0.0.1 - - [21/May/2026 22:54:59] "GET / HTTP/1.1" 200 -
+2026-05-21 22:54:59,214 | INFO | 127.0.0.1 - - [21/May/2026 22:54:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-05-21 22:54:59,221 | INFO | 127.0.0.1 - - [21/May/2026 22:54:59] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2026-05-21 22:55:16,624 | INFO | Index page opened by user: Макар
+2026-05-21 22:55:16,624 | INFO | Filters applied | user=Макар | sort=importance_desc | status=all | category=all
+2026-05-21 22:55:16,626 | INFO | Tasks loaded successfully | user=Макар | count=0
+2026-05-21 22:55:16,637 | INFO | 127.0.0.1 - - [21/May/2026 22:55:16] "GET / HTTP/1.1" 200 -
+2026-05-21 22:55:16,669 | INFO | 127.0.0.1 - - [21/May/2026 22:55:16] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-05-21 22:55:16,672 | INFO | 127.0.0.1 - - [21/May/2026 22:55:16] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -

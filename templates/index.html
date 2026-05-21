@@ -1,0 +1,174 @@
+{% extends "base.html" %}
+
+{% block title %}Мои задачи{% endblock %}
+
+{% block content %}
+
+<h1>Мои задачи</h1>
+
+ <div class="stat-card">
+        <div class="stat-number">
+            {{ completed_tasks_count }} / {{ all_tasks_count }} ----    {{ completion_percent }}%
+        </div>
+
+        <div class="stat-label">
+            Выполнено
+        </div>
+ </div>
+
+<!-- ФИЛЬТРЫ -->
+
+<div class="filters">
+
+    <form method="GET">
+
+        <!-- СОРТИРОВКА -->
+
+        <select name="sort" class="input">
+
+            <option value="importance_desc"
+                {% if current_sort == "importance_desc" %}selected{% endif %}>
+                Важность ↓
+            </option>
+
+            <option value="importance_asc"
+                {% if current_sort == "importance_asc" %}selected{% endif %}>
+                Важность ↑
+            </option>
+
+            <option value="date_desc"
+                {% if current_sort == "date_desc" %}selected{% endif %}>
+                Сначала новые
+            </option>
+
+        </select>
+
+        <!-- СТАТУС -->
+
+        <select name="status" class="input">
+
+            <option value="all"
+                {% if current_status == "all" %}selected{% endif %}>
+                Все задачи
+            </option>
+
+            <option value="completed"
+                {% if current_status == "completed" %}selected{% endif %}>
+                Выполненные
+            </option>
+
+            <option value="uncompleted"
+                {% if current_status == "uncompleted" %}selected{% endif %}>
+                Невыполненные
+            </option>
+
+        </select>
+
+        <!-- КАТЕГОРИИ -->
+
+        <select name="category" class="input">
+
+            <option value="all">
+                Все категории
+            </option>
+
+            {% for category in categories %}
+
+                <option value="{{ category.id }}"
+                    {% if current_category == category.id|string %}
+                        selected
+                    {% endif %}
+                >
+                    {{ category.title }}
+                </option>
+
+            {% endfor %}
+
+        </select>
+
+        <button class="btn-primary" type="submit">
+            Применить
+        </button>
+
+    </form>
+
+</div>
+
+<!-- СПИСОК ЗАДАЧ -->
+
+<div class="task-list">
+
+    {% if tasks %}
+
+        {% for task in tasks %}
+
+            <div class="
+                task
+                importance-{{ task.importance_level }}
+                {% if task.completed %}completed{% endif %}
+            ">
+
+                <!-- ИНФОРМАЦИЯ -->
+
+                <div>
+
+                    <div class="task-title">
+                        {{ task.title }}
+                    </div>
+
+                    <div class="text-muted">
+                        {{ importance_names[task.importance_level] }}
+                    </div>
+
+                    <div class="text-muted">
+                        {{ task.category.title }}
+                    </div>
+
+                    <div class="text-muted">
+                        {{ task.created_date.strftime("%d.%m.%Y") }}
+                    </div>
+
+                </div>
+
+                <!-- КНОПКИ -->
+
+                <div class="task-actions">
+
+                    <a href="/edit_task/{{ task.id }}"
+                       class="btn-secondary">
+                        Edit
+                    </a>
+
+                    <form action="/delete_task/{{ task.id }}"
+                          method="POST"
+                          style="display:inline;">
+
+                        <button class="btn-danger" type="submit">
+                            Delete
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        {% endfor %}
+
+    {% else %}
+
+        <div class="empty-state">
+
+            <h3>Задач нет</h3>
+
+            <p class="text-muted">
+                Попробуй изменить фильтры или создать новую задачу
+            </p>
+
+        </div>
+
+    {% endif %}
+
+</div>
+
+{% endblock %}
